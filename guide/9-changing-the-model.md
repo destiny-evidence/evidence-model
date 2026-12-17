@@ -66,3 +66,22 @@ line and gathers the discussion beside it.
 | `shapes/evrepo-core-shapes.ttl` | The rules records are checked against, also used to build forms. |
 | `migration/` | Converts version 1 records to version 2. |
 | `tests/` | The automatic checks. |
+
+## Previewing the website
+
+The guide, the model map and the design notes are published as a website
+with GitHub Pages. To see the site on your own computer before a change is
+merged, you need Ruby 3 and Bundler (on a Mac, `brew install ruby`; the Ruby
+that comes with macOS is too old). Then, from the top of the repository:
+
+```bash
+.github/pages/serve.sh
+```
+
+The first run installs what it needs, which takes a few minutes. Then open
+<http://127.0.0.1:4000/evidence-model/>. Stop it with Ctrl-C, and run it
+again to see later edits.
+
+The model map alone needs none of this: open `guide/map/index.html` in a
+browser. After changing the ontology, rebuild the map with
+`python guide/map/build.py`.
