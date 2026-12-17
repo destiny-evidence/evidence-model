@@ -4,6 +4,17 @@ Versions follow [semantic versioning](https://semver.org/): a major version
 may change what existing records mean, a minor version only adds terms, and a
 patch only changes labels, comments or documentation.
 
+## Proposed: Population or Characteristic
+
+See `docs/population-or-characteristic.md`. Comments and documentation only.
+
+- Wrote down the rule for where a description of who was studied goes: what
+  decides who is in a group is coded on the `Population`; what was measured
+  about the members is an Observation of a `Characteristic`.
+- Reworded the comments on `Population` and `Characteristic` to say so.
+  `Population`'s comment no longer calls its codes "characteristics".
+- Added `examples/population-or-characteristic.jsonld`.
+
 ## Proposed: The link to a shared concept
 
 See `docs/shared-concept.md`. Adds one term.
