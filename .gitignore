@@ -5,3 +5,4 @@ __pycache__/
 .github/pages/site/
 .github/pages/_site/
 .github/pages/Gemfile.lock
+.sass-cache/
