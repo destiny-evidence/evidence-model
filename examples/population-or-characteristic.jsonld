@@ -1,0 +1,66 @@
+{
+  "@context": {
+    "@vocab": "https://vocab.evidence-repository.org/",
+    "vax": "https://example.org/vocab/vaccine-delivery/",
+    "_comment": null
+  },
+  "_comment": "Illustrative only, not from a study. Shows where a description of who was studied goes. What decides who is in a group (the age range, which sexes, being in school) is coded on the Population by a domain vocabulary. What was measured about the members (mean age, the share of girls) is an Observation of a Characteristic. Girls and boys reported separately within one Arm are two Populations, each coded by sex. The vax: terms stand for a domain vocabulary and are not part of the core.",
+  "@type": "LinkedDataEnhancement",
+  "hasInvestigation": {
+    "@type": "Investigation",
+    "n": 800,
+    "unitOfAnalysis": "pupil",
+    "hasPopulation": { "@id": "_:pupils", "@type": "Population",
+      "name": "Pupils aged 9 to 14",
+      "description": "Girls and boys aged 9 to 14 enrolled in 20 primary and lower-secondary schools.",
+      "supportingText": "All enrolled pupils aged 9-14 years, both girls and boys, were eligible.",
+      "vax:ageGroup": { "@id": "vax:age-9-14" },
+      "vax:sex": { "@id": "vax:female-and-male" },
+      "vax:schoolEnrolment": { "@id": "vax:in-school" } },
+    "hasArm": [
+      { "@type": "Arm", "name": "School-based vaccination", "n": 400, "unitOfAnalysis": "pupil",
+        "hasPopulation": { "@id": "_:school_pupils", "@type": "Population", "name": "Pupils in schools allocated to school-based vaccination", "subPopulationOf": { "@id": "_:pupils" } },
+        "hasIntervention": { "@type": "Intervention", "name": "HPV vaccination at school" },
+        "hasObservation": [
+          { "@type": "ContinuousObservation", "sourceLocation": "Table 1",
+            "measures": { "@id": "_:age", "@type": "Characteristic", "name": "Age", "measurementUnit": "years",
+              "sharedConcept": { "@id": "vax:equity-age" } },
+            "hasTimePoint": { "@id": "_:baseline", "@type": "TimePoint", "name": "baseline" },
+            "n": 400, "mean": 11.3, "sd": 1.1 },
+          { "@type": "DichotomousObservation", "sourceLocation": "Table 1",
+            "measures": { "@id": "_:girls", "@type": "Characteristic", "name": "Girls",
+              "sharedConcept": { "@id": "vax:equity-gender" } },
+            "hasTimePoint": { "@id": "_:baseline" },
+            "n": 400, "events": 208, "percentage": 52 },
+          { "@type": "DichotomousObservation", "sourceLocation": "Table 3",
+            "measures": { "@id": "_:dose", "@type": "Outcome", "name": "Received a first dose" },
+            "hasTimePoint": { "@id": "_:endline", "@type": "TimePoint", "name": "end of the school year" },
+            "hasPopulation": { "@type": "Population", "name": "Girls in school-based vaccination schools",
+              "subPopulationOf": { "@id": "_:school_pupils" },
+              "vax:sex": { "@id": "vax:female-only" } },
+            "n": 208, "events": 177 },
+          { "@type": "DichotomousObservation", "sourceLocation": "Table 3",
+            "measures": { "@id": "_:dose" },
+            "hasTimePoint": { "@id": "_:endline" },
+            "hasPopulation": { "@type": "Population", "name": "Boys in school-based vaccination schools",
+              "subPopulationOf": { "@id": "_:school_pupils" },
+              "vax:sex": { "@id": "vax:male-only" } },
+            "n": 192, "events": 149 }
+        ] },
+      { "@type": "Arm", "name": "Facility-based vaccination", "n": 400, "unitOfAnalysis": "pupil",
+        "hasPopulation": { "@type": "Population", "name": "Pupils in schools allocated to facility-based vaccination", "subPopulationOf": { "@id": "_:pupils" } },
+        "hasIntervention": { "@type": "Intervention", "name": "Referral to a health facility for HPV vaccination" },
+        "hasObservation": [
+          { "@type": "ContinuousObservation", "sourceLocation": "Table 1",
+            "measures": { "@id": "_:age" }, "hasTimePoint": { "@id": "_:baseline" },
+            "n": 400, "mean": 11.4, "sd": 1.2 },
+          { "@type": "DichotomousObservation", "sourceLocation": "Table 1",
+            "measures": { "@id": "_:girls" }, "hasTimePoint": { "@id": "_:baseline" },
+            "n": 400, "events": 200, "percentage": 50 },
+          { "@type": "DichotomousObservation", "sourceLocation": "Table 3",
+            "measures": { "@id": "_:dose" }, "hasTimePoint": { "@id": "_:endline" },
+            "n": 400, "events": 196 }
+        ] }
+    ]
+  }
+}

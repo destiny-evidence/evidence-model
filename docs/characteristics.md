@@ -41,6 +41,9 @@ the members is an Observation.**
 | Defines who is in the group | Year 2 pupils in four primary schools | `Population` |
 | Measured about the group | Mean age 6.8 (SD 0.4); 31 of 60 girls | An Observation of a `Characteristic` |
 
+The rule for telling them apart, with cases, is in
+[population-or-characteristic.md](population-or-characteristic.md).
+
 **A Characteristic can still appear in a Finding.** A baseline balance test
 compares Arms on age, and an association study may relate age to an outcome.
 Neither makes age an outcome.
