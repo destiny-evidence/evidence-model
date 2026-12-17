@@ -74,10 +74,11 @@ girl. "Female and male" is true of each member too: it says the group was
 open to both. A share, such as 52% girls, is never a Population code.
 
 **A figure does not decide membership.** A mean age of 11.3 does not make
-every member 9 to 14. Where a paper gives only figures, any age group coded on
-the Population is the coder's judgement, not something reported. Record the
-text it rests on in `supportingText`, or leave the code out. Do not code a
-band from a mean and leave the reader to think it was a criterion.
+every member 9 to 14. Every conceptual code is a coder's judgement, even when
+the paper states the criterion outright, so what matters is that the code
+shows what it rests on. Record that text in `supportingText`. A band coded
+from "aged 9 to 14 were eligible" and one coded from "mean age 11.3" then
+read differently, and a reader can tell which is which.
 
 **Membership is fixed when the group is formed; Characteristics can change.**
 A Population has no time point. Anything that can change during the study,
@@ -117,10 +118,6 @@ Population; a reader asking "what share were girls?" reads the Observations.
   "9 to 14 years" keeps only the band. The exact range lives only in the
   Population's `description`. The core has no structured way to state a
   numeric criterion, and this proposal does not add one.
-- **A Population code inferred from figures is not marked as inferred.**
-  `supportingText` shows what it rests on, but nothing says "the paper did not
-  state this criterion". A vocabulary that cares can wrap the code in a
-  `CodingAnnotation`; the core does not require it.
 - **Who the units are, and who they are not, overlap with Setting.** "In
   school" describes the pupils; "a school" is where. A vocabulary can code
   "out-of-school adolescents" on the Population and "hard to reach" on the
