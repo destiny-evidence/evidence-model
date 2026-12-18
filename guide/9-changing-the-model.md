@@ -69,18 +69,18 @@ line and gathers the discussion beside it.
 
 ## Previewing the website
 
-The guide, the model map and the design notes are published as a website
-with GitHub Pages. To see the site on your own computer before a change is
-merged, you need Ruby 3 and Bundler (on a Mac, `brew install ruby`; the Ruby
-that comes with macOS is too old). Then, from the top of the repository:
+The guide, the model map and the design notes are published as a website,
+built with [MyST](https://mystmd.org). To see the site on your own computer
+before a change is merged, you need Node.js 20 or later (on a Mac, `brew
+install node`). Then, from the top of the repository:
 
 ```bash
-.github/pages/serve.sh
+npx mystmd start
 ```
 
-The first run installs what it needs, which takes a few minutes. Then open
-<http://127.0.0.1:4000/evidence-model/>. Stop it with Ctrl-C, and run it
-again to see later edits.
+Open the address it prints, usually <http://localhost:3000>. The page updates
+as you edit. Stop it with Ctrl-C. Which pages appear, and in what order, is
+set in `myst.yml`.
 
 The model map alone needs none of this: open `guide/map/index.html` in a
 browser. After changing the ontology, rebuild the map with

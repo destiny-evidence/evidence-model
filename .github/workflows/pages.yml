@@ -1,8 +1,8 @@
 name: Pages
 
-# Publishes the guide, the model map, the design notes and the examples as a
-# website. In the repository settings, Pages must use "GitHub Actions" as its
-# source.
+# Publishes the guide, the model map and the design notes as a website, built
+# with MyST from myst.yml. In the repository settings, Pages must use "GitHub
+# Actions" as its source.
 
 on:
   push:
@@ -24,12 +24,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - run: .github/pages/stage.sh site
-      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/setup-node@v4
         with:
-          source: ./site
-          destination: ./_site
+          node-version: 22
+      - run: npm install -g mystmd@1.15.0
+      - run: myst build --html
+        env:
+          BASE_URL: /evidence-model
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/html
 
   deploy:
     needs: build

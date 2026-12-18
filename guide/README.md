@@ -11,7 +11,7 @@ model. This guide is the way in.
 
 ![The core model map: Investigation, Arm, Observation, Finding and EffectEstimate in a row, with the classes they point to around them.](img/model-map.png)
 
-The [interactive model map](map/index.html) shows every part of the model.
+The [interactive model map](model-map.md) shows every part of the model.
 Click a box to read what it is and what points to it. The map can also show
 how two real vocabularies attach their own fields, and lets you try adding
 one of your own.

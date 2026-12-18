@@ -15,8 +15,8 @@ See `guide/README.md`. Documentation only: no term changes.
   how the model changes.
 - Moved the model map into `guide/map/`. `guide/map/build.py` builds it from
   the ontology, and a test fails while it is out of date.
-- Added a workflow that publishes the guide, the map, the design notes and
-  the examples to GitHub Pages.
+- Added `myst.yml` and a workflow that builds the guide, the map and the
+  design notes into a website with MyST and publishes it to GitHub Pages.
 
 ## Proposed: Population or Characteristic
 

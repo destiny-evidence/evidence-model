@@ -1,7 +1,7 @@
 # 3. The building blocks
 
 Each part of the model is a **class**: a kind of thing a record contains.
-This page takes them in the order a record is usually built. The [model map](map/index.html) shows the same parts and how they connect.
+This page takes them in the order a record is usually built. The [model map](model-map.md) shows the same parts and how they connect.
 
 ## The study and its groups
 

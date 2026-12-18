@@ -23,7 +23,7 @@ A vocabulary has three parts.
 Each field you add says which part of the core it describes. These are the
 parts vocabularies most often add to, with examples from two vocabularies
 that have been mapped onto the model: one for HPV vaccine delivery and one
-for climate and health (DESTINY). The [model map](map/index.html) shows both;
+for climate and health (DESTINY). The [model map](model-map.md) shows both;
 switch them on with the buttons at the top.
 
 | Core part | Add fields that describe | Examples |
@@ -106,6 +106,6 @@ A practical order of work for a field joining the model:
 5. **Try it on real papers.** The questions a coder cannot answer are the
    ones the vocabulary has not settled.
 
-The [model map](map/index.html) lets you sketch this: press **+** on a box to
+The [model map](model-map.md) lets you sketch this: press **+** on a box to
 add a field of your own, give it a list of options, and see where it sits.
 What you add is kept in your own browser and is not sent anywhere.
