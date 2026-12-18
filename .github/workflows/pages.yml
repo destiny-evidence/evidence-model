@@ -3,10 +3,18 @@ name: Pages
 # Publishes the guide, the model map and the design notes as a website, built
 # with MyST from myst.yml. In the repository settings, Pages must use "GitHub
 # Actions" as its source.
+#
+# Until the version 2 proposals have landed on main, the site is built from
+# the guide's branch, the tip of the proposal stack, so the guide describes
+# the model as proposed. The github-pages environment must allow deployment
+# from that branch (Settings, Environments, github-pages). When the stack has
+# landed, drop the branch from this list.
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - proposal/guide-for-subject-experts
   workflow_dispatch:
 
 permissions:
