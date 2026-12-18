@@ -11,6 +11,10 @@ The model is written as an OWL ontology, but should be treated as a
 *schematic ontology* where the primary aim is to provide an adequate schema
 for the data rather than seeking to provide reasoning or other capabilities.
 
+**New to the model?** Start with [the guide](guide/README.md), written for
+people who know evidence but not ontologies, and the
+[model map](guide/map/index.html).
+
 Domain content, such as outcome and intervention taxonomies, does not belong
 here. It lives in the sector vocabularies managed in the
 [taxonomy builder](https://github.com/destiny-evidence/taxonomy-builder), which
@@ -28,7 +32,8 @@ released as numbered versions; consumers pin a version.
 |------|------------|
 | `ontology/evrepo-core.ttl` | The core model (OWL, Turtle) |
 | `shapes/evrepo-core-shapes.ttl` | SHACL shapes for version 2: validation, and what a form needs |
-| `docs/` | The model explained, with open questions |
+| `guide/` | The model explained for subject experts, and the model map |
+| `docs/` | Design notes: each decision, with open questions |
 | `examples/` | Worked records, checked against the model by the tests |
 | `migration/` | Version 1 fixtures and a script that rewrites them as version 2 |
 | `tests/` | Checks run on every change |

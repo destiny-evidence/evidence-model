@@ -4,6 +4,20 @@ Versions follow [semantic versioning](https://semver.org/): a major version
 may change what existing records mean, a minor version only adds terms, and a
 patch only changes labels, comments or documentation.
 
+## Proposed: A guide for subject experts
+
+See `guide/README.md`. Documentation only: no term changes.
+
+- Added `guide/`, nine short pages that explain the core model to people who
+  know evidence but not ontologies: what it is, one study written as a
+  record, each class, the shape for each kind of result, the rules for where
+  things go, how a vocabulary attaches, what is still open, a glossary and
+  how the model changes.
+- Moved the model map into `guide/map/`. `guide/map/build.py` builds it from
+  the ontology, and a test fails while it is out of date.
+- Added `myst.yml` and a workflow that builds the guide, the map and the
+  design notes into a website with MyST and publishes it to GitHub Pages.
+
 ## Proposed: Population or Characteristic
 
 See `docs/population-or-characteristic.md`. Comments and documentation only.

@@ -1,0 +1,48 @@
+# The website: the guide, the model map and the design notes, built with
+# MyST (https://mystmd.org). Preview with `npx mystmd start`; the Pages
+# workflow builds it with `myst build --html`.
+version: 1
+project:
+  title: Evidence Repository Core Model
+  description: The domain-free structure that every evidence vocabulary plugs into.
+  github: https://github.com/destiny-evidence/evidence-model
+  toc:
+    - file: guide/README.md
+    - title: The guide
+      children:
+        - file: guide/1-what-it-is.md
+        - file: guide/2-a-study-as-a-record.md
+        - file: guide/3-building-blocks.md
+        - file: guide/4-kinds-of-result.md
+        - file: guide/5-where-things-go.md
+        - file: guide/6-your-vocabulary.md
+        - file: guide/7-open-questions.md
+        - file: guide/8-glossary.md
+        - file: guide/9-changing-the-model.md
+    - file: guide/model-map.md
+    - title: Design notes
+      children:
+        - file: docs/observation-model.md
+        - file: docs/shapes.md
+        - file: docs/core-shapes.md
+        - file: docs/study-factors.md
+        - file: docs/population.md
+        - file: docs/population-or-characteristic.md
+        - file: docs/characteristics.md
+        - file: docs/setting.md
+        - file: docs/study-level-observations.md
+        - file: docs/counts.md
+        - file: docs/unit-of-analysis.md
+        - file: docs/observation-kinds.md
+        - file: docs/measurement-unit.md
+        - file: docs/desirable-direction.md
+        - file: docs/shared-concept.md
+        - file: docs/finding-description-and-type.md
+        - file: docs/hypothesis-tests.md
+site:
+  template: book-theme
+  options:
+    folders: true
+    favicon: guide/img/favicon.png
+    logo: guide/img/favicon.png
+    logo_text: Evidence Repository Core Model

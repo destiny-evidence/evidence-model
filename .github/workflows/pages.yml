@@ -1,0 +1,54 @@
+name: Pages
+
+# Publishes the guide, the model map and the design notes as a website, built
+# with MyST from myst.yml. In the repository settings, Pages must use "GitHub
+# Actions" as its source.
+#
+# Until the version 2 proposals have landed on main, the site is built from
+# the guide's branch, the tip of the proposal stack, so the guide describes
+# the model as proposed. The github-pages environment must allow deployment
+# from that branch (Settings, Environments, github-pages). When the stack has
+# landed, drop the branch from this list.
+
+on:
+  push:
+    branches:
+      - main
+      - proposal/guide-for-subject-experts
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g mystmd@1.15.0
+      - run: myst build --html
+        env:
+          BASE_URL: /evidence-model
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/html
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
